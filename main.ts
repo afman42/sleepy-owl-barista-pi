@@ -197,10 +197,10 @@ line('M 708 910 Q 785 935 866 906','bb9976',4);
 ellipse(786,737,141,59,'fff5da','a78161',5);
 ellipse(786,737,126,46,gradient('79503a','a66e45',697,782),'c39a6c',3);
 line('M 682 719 C 727 685 839 688 883 711','d7a775',3);
-// Refinement: a huge round left lobe, pinched right lobe, deep cleft,
-// and a banana-bent point. Clean, uninterrupted silhouette is the whole gag.
-shape('M 799 771 C 778 755 691 753 695 721 C 697 685 745 692 765 728 C 775 709 796 712 796 727 C 795 743 818 753 855 759 Q 831 778 799 771 Z','fff5da');
-line('M 711 719 C 715 705 737 710 748 720','fffdf0',4);
+// Deep coffee-dark cleft separates a huge round lobe from a squished one.
+// Unequal lobe heights tilt the off-centre heart; both sides taper to a bent tip.
+shape('M 778 738 C 762 696 737 687 714 704 C 676 732 730 753 782 761 C 812 766 833 773 853 765 C 830 758 818 749 826 735 C 845 705 798 697 778 738 Z','fff5da');
+line('M 710 720 C 716 705 737 705 750 716','fffdf0',4);
 // One escaped foam drip follows the coffee toward the rim.
 shape('M 879 751 C 885 744 896 749 895 756 Q 893 766 886 766 C 878 764 876 756 879 751 Z','fff2d4');
 // Thin milk arc terminates on the upper edge of the foam, not over its silhouette.
